@@ -42,19 +42,7 @@ El resultado une las líneas con `+`. En este panel es `A6+AStorga49+Madrid376`,
 | Este proyecto | 66,4 % | 65,9 % |
 | Referencia del profesorado | 68,7 % | 60,9 % |
 
-## Instalación
 
-Requiere Python 3.13 o superior.
-
-```bash
-git clone https://github.com/YasinH3/Vision-Artificial-P2-ML.git
-cd Vision-Artificial-P2-ML
-python -m venv .venv
-source .venv/bin/activate      # En Windows: .venv\Scripts\activate
-pip install -e .
-```
-
-La opción `-e` es necesaria: los scripts buscan `data/` y `results/` dentro del repositorio.
 
 ## Datos
 
