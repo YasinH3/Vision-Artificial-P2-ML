@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editores y sistema
+.idea/
+.vscode/
+*~
+.DS_Store
+
+# Imágenes anotadas (se regeneran con los scripts)
+results/detection/imgs/
+results/ocr_panels/imgs/
+
+# Datos de la asignatura (no se distribuyen)
+/data/

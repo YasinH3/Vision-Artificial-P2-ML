@@ -1,0 +1,22 @@
+[project]
+name = "panel-ocr"
+version = "0.1.0"
+description = "Detección y lectura (OCR) de paneles de carretera con OpenCV y scikit-learn"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "numpy",
+    "opencv-python>=4.13.0.92",
+    "scikit-learn>=1.8.0",
+]
+
+[project.optional-dependencies]
+notebook = ["ipykernel>=7.2.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/panel_ocr"]
